@@ -1,0 +1,15 @@
+# Proprietary Google application binaries
+/prebuilts/
+*.apk
+*.apex
+
+# Local backups
+*.bak
+*.bak-*
+*.orig
+*.rej
+
+# Temporary files
+*.swp
+*~
+.DS_Store
